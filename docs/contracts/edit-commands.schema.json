@@ -1,0 +1,210 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Edit plan (seconds; every command uses the same base projectRevision)",
+  "type": "array",
+  "minItems": 1,
+  "maxItems": 500,
+  "items": {
+    "oneOf": [
+      {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "projectRevision",
+          "assetId"
+        ],
+        "properties": {
+          "type": {
+            "const": "import_asset"
+          },
+          "projectRevision": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "assetId": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]{1,80}$"
+          }
+        }
+      },
+      {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "projectRevision",
+          "clipId",
+          "assetId",
+          "in",
+          "out"
+        ],
+        "properties": {
+          "type": {
+            "const": "add_clip"
+          },
+          "projectRevision": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "clipId": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]{1,80}$"
+          },
+          "assetId": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]{1,80}$"
+          },
+          "in": {
+            "type": "number",
+            "minimum": 0
+          },
+          "out": {
+            "type": "number",
+            "minimum": 0
+          }
+        }
+      },
+      {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "projectRevision",
+          "clipId",
+          "in",
+          "out"
+        ],
+        "properties": {
+          "type": {
+            "const": "trim"
+          },
+          "projectRevision": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "clipId": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]{1,80}$"
+          },
+          "in": {
+            "type": "number",
+            "minimum": 0
+          },
+          "out": {
+            "type": "number",
+            "minimum": 0
+          }
+        }
+      },
+      {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "projectRevision",
+          "clipId",
+          "at",
+          "newClipId"
+        ],
+        "properties": {
+          "type": {
+            "const": "split"
+          },
+          "projectRevision": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "clipId": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]{1,80}$"
+          },
+          "at": {
+            "type": "number",
+            "minimum": 0
+          },
+          "newClipId": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]{1,80}$"
+          }
+        }
+      },
+      {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "projectRevision",
+          "clipId",
+          "toIndex"
+        ],
+        "properties": {
+          "type": {
+            "const": "move"
+          },
+          "projectRevision": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "clipId": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]{1,80}$"
+          },
+          "toIndex": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "projectRevision",
+          "clipId"
+        ],
+        "properties": {
+          "type": {
+            "const": "remove"
+          },
+          "projectRevision": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "clipId": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]{1,80}$"
+          }
+        }
+      },
+      {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "projectRevision",
+          "clipId",
+          "text"
+        ],
+        "properties": {
+          "type": {
+            "const": "set_caption"
+          },
+          "projectRevision": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "clipId": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]{1,80}$"
+          },
+          "text": {
+            "type": "string",
+            "maxLength": 4000
+          }
+        }
+      }
+    ]
+  }
+}

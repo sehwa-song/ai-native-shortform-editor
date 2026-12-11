@@ -1,0 +1,416 @@
+{
+  "schema_version": 1,
+  "video_id": "a_MedBjLMfA",
+  "source_url": "https://www.youtube.com/watch?v=a_MedBjLMfA",
+  "analysis_date": "2026-12-11",
+  "metadata": {
+    "id": "a_MedBjLMfA",
+    "title": "17만 만들어 준 최고의 클로드 편집 스킬 10개 #claude",
+    "channel": "오웬 | 게으른 빌더",
+    "upload_date": "20261210",
+    "duration": 16,
+    "view_count": 20239,
+    "license": null,
+    "language": "ko",
+    "webpage_url": "https://www.youtube.com/watch?v=a_MedBjLMfA",
+    "epoch": 1796971050,
+    "description_summary": "Pinned comment 확인과 subscription을 요청합니다. 개별 Skill repository URL이나 installation instructions는 description에 없습니다.",
+    "description_raw_location": "C:\\Users\\pxh7y\\orca\\workspaces\\ai-native-shortform-editor-media\\a_MedBjLMfA\\source.info.json"
+  },
+  "chapters": [],
+  "source_media": {
+    "duration_seconds": 15.614,
+    "width": 608,
+    "height": 1080,
+    "fps": "30/1",
+    "scene_threshold": 0.3,
+    "scene_change_count": 10,
+    "scene_changes_per_minute": 38.42705264506212,
+    "scene_times_seconds": [
+      1.333333,
+      2.6,
+      3.933333,
+      5.2,
+      6.466667,
+      7.666667,
+      8.866667,
+      10.066667,
+      12.566667,
+      13.766667
+    ],
+    "note": "Automatic scene changes are proxies, not a manually counted cut rate."
+  },
+  "evidence_legend": {
+    "shown": "영상 안의 UI / result가 보임. 독립 product 실행 검증을 뜻하지 않음",
+    "claimed": "narration / promotional copy만으로 소개, 실행 / 정확도 미검증",
+    "explained": "concept / personal workflow 설명"
+  },
+  "transcript_provenance": {
+    "primary_source": "YouTube Korean automatic captions (ko-orig), not manual subtitles",
+    "manual_subtitles_available": false,
+    "published_form": "timestamped analytical paraphrase; full copyrighted transcript not republished",
+    "subtitles": {
+      "segment_count": 2,
+      "covered_seconds": 2.75,
+      "gaps_at_least_5_seconds": [
+        [
+          0,
+          11.79
+        ]
+      ]
+    },
+    "whisper": {
+      "model": "large-v3",
+      "device": "cuda",
+      "device_index": 1,
+      "compute_type": "float16",
+      "language": "nn",
+      "language_probability": 0.61328125,
+      "elapsed_seconds": 2.0501177310943604,
+      "segment_count": 0,
+      "covered_seconds": 0,
+      "gaps_at_least_5_seconds": [
+        [
+          0,
+          15.61
+        ]
+      ],
+      "physical_gpu_verified": false,
+      "device_index_scope": "logical CUDA ordinal; UUID/PCI mapping not recorded for this run"
+    }
+  },
+  "captures": [
+    {
+      "file": "captures/0000500-hook.jpg",
+      "timestamp_seconds": 0.5,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    },
+    {
+      "file": "captures/0001900-ghost-editor.jpg",
+      "timestamp_seconds": 1.9,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    },
+    {
+      "file": "captures/0003200-motion-skills.jpg",
+      "timestamp_seconds": 3.2,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    },
+    {
+      "file": "captures/0004500-ffmpeg-skill.jpg",
+      "timestamp_seconds": 4.5,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    },
+    {
+      "file": "captures/0005800-motionclone.jpg",
+      "timestamp_seconds": 5.8,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    },
+    {
+      "file": "captures/0007000-claude-youtube.jpg",
+      "timestamp_seconds": 7.0,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    },
+    {
+      "file": "captures/0008200-rea-video.jpg",
+      "timestamp_seconds": 8.2,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    },
+    {
+      "file": "captures/0009500-hyperframes.jpg",
+      "timestamp_seconds": 9.5,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    },
+    {
+      "file": "captures/0010700-threejs.jpg",
+      "timestamp_seconds": 10.7,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    },
+    {
+      "file": "captures/0011900-openmontage.jpg",
+      "timestamp_seconds": 11.9,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    },
+    {
+      "file": "captures/0013100-awesome-skills.jpg",
+      "timestamp_seconds": 13.1,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    },
+    {
+      "file": "captures/0014400-cta.jpg",
+      "timestamp_seconds": 14.4,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    }
+  ],
+  "sections": [
+    {
+      "start_seconds": 0,
+      "end_seconds": 1.333333,
+      "type": "hook",
+      "on_screen": "작업실의 person / monitor, 큰 숫자와 무료 Skills headline",
+      "subject": "person + overlay",
+      "editing": "continuous background shot, yellow/white bold text",
+      "key_claim": "성과 숫자와 무료 tool 목록으로 attention 유도; 성과 인과관계 미검증",
+      "capture": "captures/0000500-hook.jpg",
+      "id": "S01",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    },
+    {
+      "start_seconds": 1.333333,
+      "end_seconds": 2.6,
+      "type": "feature",
+      "on_screen": "Ghost-editor sample grid",
+      "subject": "product montage",
+      "editing": "hard overlay replacement",
+      "key_claim": "여러 style로 자동 편집한다는 소개",
+      "capture": "captures/0001900-ghost-editor.jpg",
+      "id": "S02",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    },
+    {
+      "start_seconds": 2.6,
+      "end_seconds": 3.933333,
+      "type": "feature",
+      "on_screen": "Motion-skills motion graphic samples",
+      "subject": "product montage",
+      "editing": "numbered title + sample overlay",
+      "key_claim": "motion graphics용 Skills 묶음이라는 소개",
+      "capture": "captures/0003200-motion-skills.jpg",
+      "id": "S03",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    },
+    {
+      "start_seconds": 3.933333,
+      "end_seconds": 5.2,
+      "type": "feature",
+      "on_screen": "ffmpeg-skill editor / terminal screenshot",
+      "subject": "UI image",
+      "editing": "hard overlay replacement",
+      "key_claim": "trim, captions, audio level 작업 자동화 소개",
+      "capture": "captures/0004500-ffmpeg-skill.jpg",
+      "id": "S04",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    },
+    {
+      "start_seconds": 5.2,
+      "end_seconds": 6.466667,
+      "type": "feature",
+      "on_screen": "MotionClone before/after examples",
+      "subject": "product montage",
+      "editing": "stacked sample images",
+      "key_claim": "reference motion graphics 재현을 지원한다는 소개",
+      "capture": "captures/0005800-motionclone.jpg",
+      "id": "S05",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    },
+    {
+      "start_seconds": 6.466667,
+      "end_seconds": 7.666667,
+      "type": "feature",
+      "on_screen": "Claude-youtube YouTube card",
+      "subject": "product image",
+      "editing": "title + large overlay",
+      "key_claim": "YouTube 내용을 이해하는 Skill이라는 소개",
+      "capture": "captures/0007000-claude-youtube.jpg",
+      "id": "S06",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    },
+    {
+      "start_seconds": 7.666667,
+      "end_seconds": 8.866667,
+      "type": "feature",
+      "on_screen": "Rea-video 반복 sample frames",
+      "subject": "product montage",
+      "editing": "multi-frame comparison",
+      "key_claim": "viral video의 frame 분석과 재현을 지원한다는 소개",
+      "capture": "captures/0008200-rea-video.jpg",
+      "id": "S07",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    },
+    {
+      "start_seconds": 8.866667,
+      "end_seconds": 10.066667,
+      "type": "feature",
+      "on_screen": "Hyperframes sample catalog",
+      "subject": "product montage",
+      "editing": "sample catalog overlay",
+      "key_claim": "cut, motion graphics, sound effects를 다루는 AI editor라는 소개",
+      "capture": "captures/0009500-hyperframes.jpg",
+      "id": "S08",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    },
+    {
+      "start_seconds": 10.066667,
+      "end_seconds": 11.3,
+      "type": "feature",
+      "on_screen": "Threejs-skills globe / dashboard",
+      "subject": "product image",
+      "editing": "title + screenshot",
+      "key_claim": "3D camera / object rendering을 지원한다는 소개",
+      "capture": "captures/0010700-threejs.jpg",
+      "id": "S09",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    },
+    {
+      "start_seconds": 11.3,
+      "end_seconds": 12.566667,
+      "type": "feature",
+      "on_screen": "OpenMontage cinematic sample images",
+      "subject": "product montage",
+      "editing": "two-image overlay",
+      "key_claim": "research, assets, editing, final output 자동화를 소개",
+      "capture": "captures/0011900-openmontage.jpg",
+      "id": "S10",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    },
+    {
+      "start_seconds": 12.566667,
+      "end_seconds": 13.766667,
+      "type": "feature",
+      "on_screen": "Awesome claude video skills catalog",
+      "subject": "catalog",
+      "editing": "numbered title + grid",
+      "key_claim": "editing Skills collection 소개",
+      "capture": "captures/0013100-awesome-skills.jpg",
+      "id": "S11",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    },
+    {
+      "start_seconds": 13.766667,
+      "end_seconds": 15.614,
+      "type": "CTA",
+      "on_screen": "comment keyword와 DM 안내 overlay",
+      "subject": "person + overlay",
+      "editing": "large central text",
+      "key_claim": "comment를 통한 guide 전달 유도",
+      "capture": "captures/0014400-cta.jpg",
+      "id": "S12",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    }
+  ],
+  "features": [
+    {
+      "name": "Ghost-editor",
+      "description": "19개 style로 자동 편집한다고 소개",
+      "ui": "style sample thumbnail grid",
+      "timestamps_seconds": [
+        1.9
+      ],
+      "capture": "captures/0001900-ghost-editor.jpg",
+      "evidence": "claimed",
+      "limitation": "영상 속 수치와 지원 style은 실제 실행으로 확인하지 않음",
+      "id": "F01"
+    },
+    {
+      "name": "Motion-skills",
+      "description": "motion graphics 제작에 쓸 19개 Skills 묶음 소개",
+      "ui": "motion sample collage",
+      "timestamps_seconds": [
+        3.2
+      ],
+      "capture": "captures/0003200-motion-skills.jpg",
+      "evidence": "claimed",
+      "limitation": "개별 Skill 목록 / installation / output 생성 미확인",
+      "id": "F02"
+    },
+    {
+      "name": "ffmpeg-skill",
+      "description": "불필요 구간 trim, captions 삽입, audio level 조정을 소개",
+      "ui": "dark editor + code panel image",
+      "timestamps_seconds": [
+        4.5
+      ],
+      "capture": "captures/0004500-ffmpeg-skill.jpg",
+      "evidence": "claimed",
+      "limitation": "actual command나 전후 waveform은 보이지 않음",
+      "id": "F03"
+    },
+    {
+      "name": "MotionClone",
+      "description": "reference motion graphics를 다른 style로 재구성한다고 소개",
+      "ui": "여러 motion graphics sample",
+      "timestamps_seconds": [
+        5.8
+      ],
+      "capture": "captures/0005800-motionclone.jpg",
+      "evidence": "claimed",
+      "limitation": "reference URL 처리와 fidelity를 검증하지 않음",
+      "id": "F04"
+    },
+    {
+      "name": "Claude-youtube",
+      "description": "YouTube 내용 이해를 지원한다고 소개",
+      "ui": "YouTube thumbnail / card",
+      "timestamps_seconds": [
+        7.0
+      ],
+      "capture": "captures/0007000-claude-youtube.jpg",
+      "evidence": "claimed",
+      "limitation": "frame / audio / transcript 중 실제 ingestion source 불명확",
+      "id": "F05"
+    },
+    {
+      "name": "Rea-video",
+      "description": "viral video를 frame 단위로 분석하고 비슷하게 만든다고 소개",
+      "ui": "reference / product sample frames",
+      "timestamps_seconds": [
+        8.2
+      ],
+      "capture": "captures/0008200-rea-video.jpg",
+      "evidence": "claimed",
+      "limitation": "분석 schema와 재현 output 검증 없음",
+      "id": "F06"
+    },
+    {
+      "name": "Hyperframes",
+      "description": "cut editing, motion graphics, sound effects를 묶어 소개",
+      "ui": "editing examples catalog",
+      "timestamps_seconds": [
+        9.5
+      ],
+      "capture": "captures/0009500-hyperframes.jpg",
+      "evidence": "claimed",
+      "limitation": "AI editor 작동 과정 미시연",
+      "id": "F07"
+    },
+    {
+      "name": "Threejs-skills",
+      "description": "camera motion과 3D object rendering을 지원한다고 소개",
+      "ui": "globe dashboard sample",
+      "timestamps_seconds": [
+        10.7
+      ],
+      "capture": "captures/0010700-threejs.jpg",
+      "evidence": "claimed",
+      "limitation": "3D scene 편집 / export 미시연",
+      "id": "F08"
+    },
+    {
+      "name": "OpenMontage",
+      "description": "natural language로 research, asset collection, editing, output을 자동화한다고 소개",
+      "ui": "cinematic sample images",
+      "timestamps_seconds": [
+        11.9
+      ],
+      "capture": "captures/0011900-openmontage.jpg",
+      "evidence": "claimed",
+      "limitation": "asset provenance, timeline, render 결과 검증 없음",
+      "id": "F09"
+    },
+    {
+      "name": "Awesome claude video skills",
+      "description": "64개 editing Skills를 모았다고 소개",
+      "ui": "category별 sample grid",
+      "timestamps_seconds": [
+        13.1
+      ],
+      "capture": "captures/0013100-awesome-skills.jpg",
+      "evidence": "claimed",
+      "limitation": "collection 크기와 링크 / license 미검증",
+      "id": "F10"
+    }
+  ],
+  "uncertainties": [
+    "성과 숫자 17만의 metric / 단위는 명확하지 않습니다. 무료 여부, Skill별 지원 수량은 제작자의 claim이며 외부 product 검증을 하지 않았습니다.",
+    "영상에 표시된 tool spelling을 사용했습니다. 같은 이름의 repository와 동일한 tool인지 확인하지 않았습니다."
+  ]
+}

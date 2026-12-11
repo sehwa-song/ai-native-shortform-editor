@@ -1,0 +1,1112 @@
+{
+  "schema_version": 1,
+  "video_id": "Wbrye-4mEuE",
+  "source_url": "https://www.youtube.com/watch?v=Wbrye-4mEuE",
+  "analysis_date": "2026-12-11",
+  "metadata": {
+    "id": "Wbrye-4mEuE",
+    "title": "Claude를 영상 편집에 94시간 갈아 넣었더니, 선을 넘어버렸습니다.",
+    "channel": "디자인하는AI",
+    "upload_date": "20261203",
+    "duration": 1732,
+    "view_count": 118490,
+    "license": null,
+    "language": "ko",
+    "webpage_url": "https://www.youtube.com/watch?v=Wbrye-4mEuE",
+    "epoch": 1796971076,
+    "description_summary": "ego-lite, Newtake referral link, 공개 prompts folder, WhisperX / yt-dlp repositories와 podcast source를 연결합니다. Reference channels로 Arthur Brooks, The Diary Of A CEO, Ali Abdaal을 명시하고 14개 chapters, Music attribution도 제공합니다. Music license 표기는 전체 영상의 재배포 허락과 다릅니다.",
+    "description_raw_location": "C:\\Users\\pxh7y\\orca\\workspaces\\ai-native-shortform-editor-media\\Wbrye-4mEuE\\source.info.json"
+  },
+  "chapters": [
+    {
+      "start_seconds": 0,
+      "end_seconds": 97,
+      "topic": "Output 비교와 실험 설계"
+    },
+    {
+      "start_seconds": 97,
+      "end_seconds": 288,
+      "topic": "Single-prompt baseline"
+    },
+    {
+      "start_seconds": 288,
+      "end_seconds": 321,
+      "topic": "Branding prompt 설계"
+    },
+    {
+      "start_seconds": 321,
+      "end_seconds": 487,
+      "topic": "Browser research와 analysis"
+    },
+    {
+      "start_seconds": 487,
+      "end_seconds": 733,
+      "topic": "Direction 선택과 identity"
+    },
+    {
+      "start_seconds": 733,
+      "end_seconds": 858,
+      "topic": "Sync / motion / project transfer 문제"
+    },
+    {
+      "start_seconds": 858,
+      "end_seconds": 949,
+      "topic": "Reference component 설계"
+    },
+    {
+      "start_seconds": 949,
+      "end_seconds": 1059,
+      "topic": "MCP connection과 frame analysis"
+    },
+    {
+      "start_seconds": 1059,
+      "end_seconds": 1161,
+      "topic": "Component library / implementation"
+    },
+    {
+      "start_seconds": 1161,
+      "end_seconds": 1325,
+      "topic": "Assets 생성과 first library output"
+    },
+    {
+      "start_seconds": 1325,
+      "end_seconds": 1440,
+      "topic": "Human selection과 requirements"
+    },
+    {
+      "start_seconds": 1440,
+      "end_seconds": 1650,
+      "topic": "Preview / feedback / final output"
+    },
+    {
+      "start_seconds": 1650,
+      "end_seconds": 1696,
+      "topic": "Time와 reuse"
+    },
+    {
+      "start_seconds": 1696,
+      "end_seconds": 1731.594,
+      "topic": "Beginner tutorial / CTA"
+    }
+  ],
+  "source_media": {
+    "duration_seconds": 1731.594,
+    "width": 1920,
+    "height": 1080,
+    "fps": "30/1",
+    "scene_threshold": 0.3,
+    "scene_change_count": 83,
+    "scene_changes_per_minute": 2.875962841174086,
+    "scene_times_seconds": [
+      96.6,
+      138.333333,
+      234.433333,
+      388.4,
+      396.333333,
+      396.366667,
+      421.2,
+      421.333333,
+      436.8,
+      442.633333,
+      442.766667,
+      502.4,
+      516.266667,
+      559.033333,
+      567.0,
+      637.4,
+      659.7,
+      659.733333,
+      671.033333,
+      737.766667,
+      744.366667,
+      922.8,
+      928.366667,
+      929.2,
+      964.033333,
+      971.366667,
+      1023.066667,
+      1025.966667,
+      1027.166667,
+      1029.7,
+      1030.133333,
+      1031.9,
+      1033.9,
+      1036.133333,
+      1062.766667,
+      1063.266667,
+      1075.733333,
+      1078.2,
+      1081.266667,
+      1114.133333,
+      1117.3,
+      1136.8,
+      1137.933333,
+      1138.333333,
+      1199.9,
+      1201.566667,
+      1201.933333,
+      1207.166667,
+      1216.2,
+      1227.0,
+      1236.566667,
+      1239.766667,
+      1248.3,
+      1254.933333,
+      1286.766667,
+      1336.833333,
+      1347.966667,
+      1351.866667,
+      1353.5,
+      1356.6,
+      1364.833333,
+      1365.8,
+      1369.033333,
+      1428.466667,
+      1468.366667,
+      1472.766667,
+      1507.8,
+      1511.233333,
+      1511.3,
+      1530.366667,
+      1556.7,
+      1568.433333,
+      1571.266667,
+      1572.666667,
+      1582.0,
+      1587.3,
+      1591.1,
+      1594.766667,
+      1595.5,
+      1598.866667,
+      1603.166667,
+      1674.9,
+      1721.166667
+    ],
+    "note": "Automatic scene changes are proxies, not a manually counted cut rate."
+  },
+  "evidence_legend": {
+    "shown": "영상 안의 UI / result가 보임. 독립 product 실행 검증을 뜻하지 않음",
+    "claimed": "narration / promotional copy만으로 소개, 실행 / 정확도 미검증",
+    "explained": "concept / personal workflow 설명"
+  },
+  "transcript_provenance": {
+    "primary_source": "YouTube Korean automatic captions (ko-orig), not manual subtitles",
+    "manual_subtitles_available": false,
+    "published_form": "timestamped analytical paraphrase; full copyrighted transcript not republished",
+    "subtitles": {
+      "segment_count": 805,
+      "covered_seconds": 1642.95,
+      "gaps_at_least_5_seconds": [
+        [
+          242.09,
+          250.29
+        ],
+        [
+          693.2,
+          699.2
+        ],
+        [
+          711.4,
+          719.0
+        ],
+        [
+          1253.51,
+          1267.01
+        ],
+        [
+          1599.91,
+          1607.39
+        ],
+        [
+          1609.41,
+          1615.25
+        ],
+        [
+          1617.27,
+          1625.73
+        ],
+        [
+          1627.75,
+          1650.41
+        ]
+      ]
+    },
+    "whisper": {
+      "model": "large-v3",
+      "device": "cuda",
+      "device_index": 1,
+      "compute_type": "float16",
+      "language": "ko",
+      "language_probability": 1.0,
+      "elapsed_seconds": 260.3613603115082,
+      "segment_count": 649,
+      "covered_seconds": 1583.58,
+      "gaps_at_least_5_seconds": [
+        [
+          239.89,
+          249.55
+        ],
+        [
+          1251.13,
+          1258.81
+        ],
+        [
+          1598.05,
+          1645.99
+        ]
+      ],
+      "physical_gpu_verified": false,
+      "device_index_scope": "logical CUDA ordinal; UUID/PCI mapping not recorded for this run"
+    }
+  },
+  "captures": [
+    {
+      "file": "captures/0003000-hook.jpg",
+      "timestamp_seconds": 3,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    },
+    {
+      "file": "captures/0165000-prompt.jpg",
+      "timestamp_seconds": 165,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    },
+    {
+      "file": "captures/0224000-plan.jpg",
+      "timestamp_seconds": 224,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    },
+    {
+      "file": "captures/0266000-baseline.jpg",
+      "timestamp_seconds": 266,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    },
+    {
+      "file": "captures/0405000-clip-analysis.jpg",
+      "timestamp_seconds": 405,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    },
+    {
+      "file": "captures/0435000-parallel-research.jpg",
+      "timestamp_seconds": 435,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    },
+    {
+      "file": "captures/0505000-directions.jpg",
+      "timestamp_seconds": 505,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    },
+    {
+      "file": "captures/0550000-identity.jpg",
+      "timestamp_seconds": 550,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    },
+    {
+      "file": "captures/0680000-branding-output.jpg",
+      "timestamp_seconds": 680,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    },
+    {
+      "file": "captures/0746000-capcut.jpg",
+      "timestamp_seconds": 746,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    },
+    {
+      "file": "captures/0800000-whisperx.jpg",
+      "timestamp_seconds": 800,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    },
+    {
+      "file": "captures/0902000-analysis-criteria.jpg",
+      "timestamp_seconds": 902,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    },
+    {
+      "file": "captures/0960000-mcp.jpg",
+      "timestamp_seconds": 960,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    },
+    {
+      "file": "captures/1028000-frame-analysis.jpg",
+      "timestamp_seconds": 1028,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    },
+    {
+      "file": "captures/1080000-library.jpg",
+      "timestamp_seconds": 1080,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    },
+    {
+      "file": "captures/1122000-implementation.jpg",
+      "timestamp_seconds": 1122,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    },
+    {
+      "file": "captures/1219000-generated-assets.jpg",
+      "timestamp_seconds": 1219,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    },
+    {
+      "file": "captures/1280000-auto-result.jpg",
+      "timestamp_seconds": 1280,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    },
+    {
+      "file": "captures/1361000-selection.jpg",
+      "timestamp_seconds": 1361,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    },
+    {
+      "file": "captures/1408000-requirements.jpg",
+      "timestamp_seconds": 1408,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    },
+    {
+      "file": "captures/1485000-remote.jpg",
+      "timestamp_seconds": 1485,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    },
+    {
+      "file": "captures/1500000-preview.jpg",
+      "timestamp_seconds": 1500,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    },
+    {
+      "file": "captures/1576000-feedback.jpg",
+      "timestamp_seconds": 1576,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    },
+    {
+      "file": "captures/1640000-final.jpg",
+      "timestamp_seconds": 1640,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    },
+    {
+      "file": "captures/1716000-tutorial.jpg",
+      "timestamp_seconds": 1716,
+      "selection": "targeted visual review, informed by scene detection and subtitles"
+    }
+  ],
+  "sections": [
+    {
+      "start_seconds": 0,
+      "end_seconds": 18.1,
+      "type": "hook",
+      "on_screen": "동일 source의 baseline / enhanced vertical output 비교",
+      "subject": "output comparison",
+      "editing": "split-screen, animated borders, labels",
+      "key_claim": "같은 source와 agent여도 direction에 따라 결과 차이",
+      "capture": "captures/0003000-hook.jpg",
+      "id": "S01",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    },
+    {
+      "start_seconds": 18.1,
+      "end_seconds": 97,
+      "type": "intro",
+      "on_screen": "motion vs live-action graphics와 experiment roadmap",
+      "subject": "graphic + outputs",
+      "editing": "neon-blue cards, zoom / motion transitions",
+      "key_claim": "세 단계 실험과 creator의 투입 시간 소개",
+      "capture": "captures/0003000-hook.jpg",
+      "id": "S02",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    },
+    {
+      "start_seconds": 97,
+      "end_seconds": 148.49,
+      "type": "tutorial step",
+      "on_screen": "source clip, Claude Code environment / folder 설정",
+      "subject": "UI",
+      "editing": "screen recording, cursor, enlarged crop",
+      "key_claim": "source와 working folder를 먼저 준비",
+      "capture": "captures/0165000-prompt.jpg",
+      "id": "S03",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    },
+    {
+      "start_seconds": 148.49,
+      "end_seconds": 197.99,
+      "type": "tutorial step",
+      "on_screen": "natural-language prompt와 approval flow",
+      "subject": "UI + graphic",
+      "editing": "text highlight, approval diagram",
+      "key_claim": "vertical format, hook, silence trim, translated captions, music, render 전 승인 요청",
+      "capture": "captures/0165000-prompt.jpg",
+      "id": "S04",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    },
+    {
+      "start_seconds": 197.99,
+      "end_seconds": 237.99,
+      "type": "demo",
+      "on_screen": "agent task plan, music candidates와 edit plan",
+      "subject": "UI",
+      "editing": "scroll / highlight, waveform player",
+      "key_claim": "작업 분해와 preview / approval 뒤 render",
+      "capture": "captures/0224000-plan.jpg",
+      "id": "S05",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    },
+    {
+      "start_seconds": 237.99,
+      "end_seconds": 288,
+      "type": "comparison",
+      "on_screen": "first output playback와 critique",
+      "subject": "output",
+      "editing": "vertical embed, zoom / annotation",
+      "key_claim": "basic cut / captions는 나오지만 잦은 punch-in과 text hierarchy 문제",
+      "capture": "captures/0266000-baseline.jpg",
+      "id": "S06",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    },
+    {
+      "start_seconds": 288,
+      "end_seconds": 321,
+      "type": "tutorial step",
+      "on_screen": "branding research prompt / clip color graphic",
+      "subject": "UI + graphic",
+      "editing": "step cards, color pointers",
+      "key_claim": "visual analysis와 research 기준을 먼저 설계",
+      "capture": "captures/0405000-clip-analysis.jpg",
+      "id": "S07",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    },
+    {
+      "start_seconds": 321,
+      "end_seconds": 487,
+      "type": "demo",
+      "on_screen": "ego-lite research spaces, analysis document, image results",
+      "subject": "UI + graphic",
+      "editing": "screen recording, cards, explanatory overlays",
+      "key_claim": "여러 research tracks와 style-frame workflow; 병렬 작업 수와 무료 여부는 creator claim",
+      "capture": "captures/0435000-parallel-research.jpg",
+      "id": "S08",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    },
+    {
+      "start_seconds": 487,
+      "end_seconds": 567,
+      "type": "demo",
+      "on_screen": "direction candidates, visual identity와 style frame",
+      "subject": "UI",
+      "editing": "scroll, selected text, candidate board",
+      "key_claim": "human이 direction을 선택한 뒤 color / typography guide를 구체화",
+      "capture": "captures/0550000-identity.jpg",
+      "id": "S09",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    },
+    {
+      "start_seconds": 567,
+      "end_seconds": 637.4,
+      "type": "comparison",
+      "on_screen": "branded output playback / issues",
+      "subject": "output",
+      "editing": "vertical embed, side-by-side notes",
+      "key_claim": "look이 잡혀도 framing, B-roll, motion, music은 미흡",
+      "capture": "captures/0680000-branding-output.jpg",
+      "id": "S10",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    },
+    {
+      "start_seconds": 637.4,
+      "end_seconds": 733,
+      "type": "demo",
+      "on_screen": "수정 prompt, new output와 sync critique",
+      "subject": "UI + output",
+      "editing": "highlight, output playback, annotation",
+      "key_claim": "centering / hook / B-roll / motion 수정 후에도 timing 문제 남음",
+      "capture": "captures/0680000-branding-output.jpg",
+      "id": "S11",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    },
+    {
+      "start_seconds": 733,
+      "end_seconds": 793,
+      "type": "comparison",
+      "on_screen": "CapCut project transfer와 누락 effects 설명",
+      "subject": "UI + graphic",
+      "editing": "layered timeline insert, missing-work graphic",
+      "key_claim": "editable project 전환 시 visual fidelity 손실 경험",
+      "capture": "captures/0746000-capcut.jpg",
+      "id": "S12",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    },
+    {
+      "start_seconds": 793,
+      "end_seconds": 858,
+      "type": "feature",
+      "on_screen": "WhisperX / motion / Newtake 역할 분리 graphic",
+      "subject": "graphic",
+      "editing": "waveform animation, tool links",
+      "key_claim": "alignment, motion specification, asset generation을 분리 제안",
+      "capture": "captures/0800000-whisperx.jpg",
+      "id": "S13",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    },
+    {
+      "start_seconds": 858,
+      "end_seconds": 949,
+      "type": "tutorial step",
+      "on_screen": "reference analysis criteria와 reusable component concept",
+      "subject": "graphic + prompt",
+      "editing": "category cards, animated labels",
+      "key_claim": "look과 motion을 묶어 reusable style components로 표현",
+      "capture": "captures/0902000-analysis-criteria.jpg",
+      "id": "S14",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    },
+    {
+      "start_seconds": 949,
+      "end_seconds": 971.4,
+      "type": "tutorial step",
+      "on_screen": "Newtake plugin / MCP installation prompt",
+      "subject": "UI",
+      "editing": "enlarged screen recording",
+      "key_claim": "agent와 asset generator 연결 방법 소개",
+      "capture": "captures/0960000-mcp.jpg",
+      "id": "S15",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    },
+    {
+      "start_seconds": 971.4,
+      "end_seconds": 1059,
+      "type": "demo",
+      "on_screen": "reference URLs, agent plan, downloaded frames / word alignment",
+      "subject": "UI",
+      "editing": "scroll / highlight, frame strips",
+      "key_claim": "reference evidence를 frame / word 단위로 구조화",
+      "capture": "captures/1028000-frame-analysis.jpg",
+      "id": "S16",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    },
+    {
+      "start_seconds": 1059,
+      "end_seconds": 1161,
+      "type": "demo",
+      "on_screen": "component library, visual timelines, implementation MD, Newtake canvas",
+      "subject": "UI",
+      "editing": "scroll, cards, code document inserts",
+      "key_claim": "style cards와 implementation recipe를 분리해 재사용",
+      "capture": "captures/1080000-library.jpg",
+      "id": "S17",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    },
+    {
+      "start_seconds": 1161,
+      "end_seconds": 1248.81,
+      "type": "demo",
+      "on_screen": "edit prompt, Newtake assets, audio / video preview",
+      "subject": "UI",
+      "editing": "project navigation, generated previews",
+      "key_claim": "agent가 B-roll / music assets를 요청하고 편집에 사용",
+      "capture": "captures/1219000-generated-assets.jpg",
+      "id": "S18",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    },
+    {
+      "start_seconds": 1248.81,
+      "end_seconds": 1325,
+      "type": "comparison",
+      "on_screen": "library 기반 자동 output와 critique",
+      "subject": "output",
+      "editing": "vertical playback, annotation",
+      "key_claim": "asset / type는 개선되지만 identity와 motion detail 누락",
+      "capture": "captures/1280000-auto-result.jpg",
+      "id": "S19",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    },
+    {
+      "start_seconds": 1325,
+      "end_seconds": 1440,
+      "type": "tutorial step",
+      "on_screen": "whiteboard selection, notes, requirements와 context compact",
+      "subject": "UI",
+      "editing": "copy / arrange cards, side chat, file preview",
+      "key_claim": "human selection을 구체적 requirements로 변환",
+      "capture": "captures/1361000-selection.jpg",
+      "id": "S20",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    },
+    {
+      "start_seconds": 1440,
+      "end_seconds": 1497.31,
+      "type": "demo",
+      "on_screen": "requirements에 따른 agent 작업과 Remote Control 설명",
+      "subject": "UI + graphic",
+      "editing": "scroll, task-duration graphic",
+      "key_claim": "장기 render 작업을 관찰하는 방식; 소요 시간은 creator 경험",
+      "capture": "captures/1485000-remote.jpg",
+      "id": "S21",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    },
+    {
+      "start_seconds": 1497.31,
+      "end_seconds": 1598.866667,
+      "type": "demo",
+      "on_screen": "540×960 preview, component ID feedback, identity board merge",
+      "subject": "UI + output",
+      "editing": "preview playback, text highlight, board transfer",
+      "key_claim": "low-res preview에서 문제를 찾고 targeted feedback 반복",
+      "capture": "captures/1576000-feedback.jpg",
+      "id": "S22",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    },
+    {
+      "start_seconds": 1598.866667,
+      "end_seconds": 1650,
+      "type": "demo",
+      "on_screen": "final vertical output playback",
+      "subject": "output",
+      "editing": "split frame, generated B-roll, kinetic type, 3D graphic",
+      "key_claim": "반복 수정 후 creator가 제시한 최종 결과",
+      "capture": "captures/1640000-final.jpg",
+      "id": "S23",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    },
+    {
+      "start_seconds": 1650,
+      "end_seconds": 1696,
+      "type": "feature",
+      "on_screen": "time summary, Skill reuse, Newtake project asset list",
+      "subject": "graphic + UI",
+      "editing": "time graphic and project navigation",
+      "key_claim": "library / workflow 재사용 및 asset 수정; 시간은 self-report",
+      "capture": "captures/1219000-generated-assets.jpg",
+      "id": "S24",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    },
+    {
+      "start_seconds": 1696,
+      "end_seconds": 1731.594,
+      "type": "CTA",
+      "on_screen": "Newtake tutorial / templates 화면과 credit offer",
+      "subject": "UI + graphic",
+      "editing": "category cards, canvas template, end line",
+      "key_claim": "beginner template workflow 소개; incentive는 영상 시점 claim",
+      "capture": "captures/1716000-tutorial.jpg",
+      "id": "S25",
+      "boundary_precision": "editorial section; not every boundary is a measured cut"
+    }
+  ],
+  "features": [
+    {
+      "name": "Source folder / environment",
+      "description": "local clip과 작업 folder를 agent에 지정",
+      "ui": "Claude desktop environment dialog",
+      "timestamps_seconds": [
+        134,
+        140
+      ],
+      "capture": "captures/0165000-prompt.jpg",
+      "evidence": "shown",
+      "limitation": "현재 제품 설정이나 다른 환경의 호환성은 미검증",
+      "id": "F01"
+    },
+    {
+      "name": "Natural-language edit planning",
+      "description": "요청을 task list와 edit plan으로 구체화",
+      "ui": "chat와 task breakdown / candidates",
+      "timestamps_seconds": [
+        165,
+        224
+      ],
+      "capture": "captures/0224000-plan.jpg",
+      "evidence": "shown",
+      "limitation": "구조화된 edit-command API / JSON schema는 공개되지 않음",
+      "id": "F02"
+    },
+    {
+      "name": "Render approval gate",
+      "description": "계획 / preview를 승인한 다음 render 요청",
+      "ui": "chat plan와 music candidates",
+      "timestamps_seconds": [
+        175,
+        224,
+        235
+      ],
+      "capture": "captures/0224000-plan.jpg",
+      "evidence": "shown",
+      "limitation": "persistent permission model이나 rollback은 확인되지 않음",
+      "id": "F03"
+    },
+    {
+      "name": "Vertical reframe / face centering",
+      "description": "portrait frame에 speaker를 crop / center",
+      "ui": "vertical playback",
+      "timestamps_seconds": [
+        266,
+        680
+      ],
+      "capture": "captures/0266000-baseline.jpg",
+      "evidence": "shown",
+      "limitation": "automatic tracking의 frame-by-frame accuracy는 미측정",
+      "id": "F04"
+    },
+    {
+      "name": "Silence trim / hook reorder",
+      "description": "pause 제거와 강한 문장을 시작에 배치",
+      "ui": "prompt + edited output",
+      "timestamps_seconds": [
+        158,
+        250,
+        680
+      ],
+      "capture": "captures/0165000-prompt.jpg",
+      "evidence": "shown",
+      "limitation": "원본과 timecode별 cut diff는 제공되지 않음",
+      "id": "F05"
+    },
+    {
+      "name": "Translation / emphasized captions",
+      "description": "English speech에 Korean captions와 emphasis",
+      "ui": "vertical playback, yellow / serif keywords",
+      "timestamps_seconds": [
+        266,
+        680,
+        1520
+      ],
+      "capture": "captures/0266000-baseline.jpg",
+      "evidence": "shown",
+      "limitation": "translation / sync 품질의 정량 평가 없음",
+      "id": "F06"
+    },
+    {
+      "name": "BGM candidates / preview",
+      "description": "music options를 듣고 선택",
+      "ui": "inline audio players",
+      "timestamps_seconds": [
+        211,
+        224
+      ],
+      "capture": "captures/0224000-plan.jpg",
+      "evidence": "shown",
+      "limitation": "music 사용 권한을 독립 검증하지 않음",
+      "id": "F07"
+    },
+    {
+      "name": "Clip visual / semantic analysis",
+      "description": "topic, color, framing을 analysis document로 정리",
+      "ui": "report와 HEX color values",
+      "timestamps_seconds": [
+        405
+      ],
+      "capture": "captures/0405000-clip-analysis.jpg",
+      "evidence": "shown",
+      "limitation": "73.8% 같은 수치는 creator report 표시이며 재계산 안 함",
+      "id": "F08"
+    },
+    {
+      "name": "ego-lite parallel research",
+      "description": "여러 browser spaces에서 reference research",
+      "ui": "browser spaces / image search",
+      "timestamps_seconds": [
+        425,
+        435
+      ],
+      "capture": "captures/0435000-parallel-research.jpg",
+      "evidence": "shown",
+      "limitation": "진정한 동시 실행 수, 성능, 무료 정책은 별도 검증 없음",
+      "id": "F09"
+    },
+    {
+      "name": "Research ranking / direction candidates",
+      "description": "수집 assets와 세 direction으로 선택 지원",
+      "ui": "candidate board와 research report",
+      "timestamps_seconds": [
+        499,
+        505
+      ],
+      "capture": "captures/0505000-directions.jpg",
+      "evidence": "shown",
+      "limitation": "215장 / 90분은 creator self-report",
+      "id": "F10"
+    },
+    {
+      "name": "Visual identity / style frame",
+      "description": "color, typography, materials, composition guide 생성",
+      "ui": "identity text와 frame candidates",
+      "timestamps_seconds": [
+        540,
+        550,
+        560
+      ],
+      "capture": "captures/0550000-identity.jpg",
+      "evidence": "shown",
+      "limitation": "static frame만으로 motion quality를 보장하지 않음",
+      "id": "F11"
+    },
+    {
+      "name": "B-roll / transitions / camera / caption motion",
+      "description": "still B-roll와 animation을 반복 개선",
+      "ui": "branded output / revised output",
+      "timestamps_seconds": [
+        680,
+        700,
+        1280,
+        1640
+      ],
+      "capture": "captures/0680000-branding-output.jpg",
+      "evidence": "shown",
+      "limitation": "결과가 버전마다 달라 feature 안정성을 보장하지 않음",
+      "id": "F12"
+    },
+    {
+      "name": "Editable CapCut project transfer",
+      "description": "video / audio / captions / effects layer 분리를 시도",
+      "ui": "CapCut timeline insert",
+      "timestamps_seconds": [
+        744,
+        746
+      ],
+      "capture": "captures/0746000-capcut.jpg",
+      "evidence": "shown",
+      "limitation": "creator가 unsupported effects 누락을 보고; round-trip fidelity 검증 없음",
+      "id": "F13"
+    },
+    {
+      "name": "WhisperX word alignment",
+      "description": "word timing과 caption lead / lag 분석에 사용한다고 설명",
+      "ui": "waveform graphic와 agent task logs",
+      "timestamps_seconds": [
+        800,
+        1019,
+        1028
+      ],
+      "capture": "captures/0800000-whisperx.jpg",
+      "evidence": "claimed",
+      "limitation": "alignment log 일부만 보임; 정확도 benchmark / raw output 검증 없음",
+      "id": "F14"
+    },
+    {
+      "name": "Frame-level reference analysis / yt-dlp",
+      "description": "reference clips와 frames를 local 분석",
+      "ui": "task log와 frame samples",
+      "timestamps_seconds": [
+        1028,
+        1039
+      ],
+      "capture": "captures/1028000-frame-analysis.jpg",
+      "evidence": "shown",
+      "limitation": "source access 범위 / download rights / production support는 별도 검토",
+      "id": "F15"
+    },
+    {
+      "name": "Style component library",
+      "description": "layout, type, motion, rhythm, B-roll, sound 등을 cards로 정리",
+      "ui": "whiteboard cards와 category timelines",
+      "timestamps_seconds": [
+        1080,
+        1100
+      ],
+      "capture": "captures/1080000-library.jpg",
+      "evidence": "shown",
+      "limitation": "reference 12개 기준 전부의 정량 정확도를 재검증한 것은 아님",
+      "id": "F16"
+    },
+    {
+      "name": "Implementation recipes in Markdown",
+      "description": "component별 구현 수치를 별도 MD로 저장",
+      "ui": "Finder와 implementation document",
+      "timestamps_seconds": [
+        1114,
+        1122
+      ],
+      "capture": "captures/1122000-implementation.jpg",
+      "evidence": "shown",
+      "limitation": "해당 MD 원문 / 실행 code를 확보하거나 실행하지 않음",
+      "id": "F17"
+    },
+    {
+      "name": "Newtake MCP connection",
+      "description": "installation prompt로 asset generator 연결",
+      "ui": "plugin prompt / chat approval",
+      "timestamps_seconds": [
+        954,
+        960,
+        966
+      ],
+      "capture": "captures/0960000-mcp.jpg",
+      "evidence": "shown",
+      "limitation": "clean environment에서 handshake / auth / scopes 미검증",
+      "id": "F18"
+    },
+    {
+      "name": "Canvas transfer / duplication",
+      "description": "library를 Newtake canvas에 올리고 다음 작업에 재사용한다고 소개",
+      "ui": "Newtake project / canvas",
+      "timestamps_seconds": [
+        1138,
+        1155
+      ],
+      "capture": "captures/1080000-library.jpg",
+      "evidence": "claimed",
+      "limitation": "같은 cards 전체 transfer / duplication 동작은 끝까지 확인되지 않음",
+      "id": "F19"
+    },
+    {
+      "name": "AI image / video / music generation",
+      "description": "편집에 필요한 B-roll와 BGM 생성 요청",
+      "ui": "project assets, inline audio / video previews",
+      "timestamps_seconds": [
+        1201,
+        1219,
+        1228
+      ],
+      "capture": "captures/1219000-generated-assets.jpg",
+      "evidence": "shown",
+      "limitation": "model, cost, generation success rate, rights 미검증",
+      "id": "F20"
+    },
+    {
+      "name": "Three.js graphics",
+      "description": "3D B-roll graphics를 code로 만들도록 요청",
+      "ui": "prompt와 neon 3D output",
+      "timestamps_seconds": [
+        1183,
+        1280,
+        1640
+      ],
+      "capture": "captures/1280000-auto-result.jpg",
+      "evidence": "claimed",
+      "limitation": "output graphics는 보이지만 Three.js execution stack 자체는 미검증",
+      "id": "F21"
+    },
+    {
+      "name": "Human selection / notes",
+      "description": "원본 library에서 필요한 component를 골라 별도 frame에 묶음",
+      "ui": "whiteboard selected cards와 annotation",
+      "timestamps_seconds": [
+        1352,
+        1361,
+        1373
+      ],
+      "capture": "captures/1361000-selection.jpg",
+      "evidence": "shown",
+      "limitation": "template 자동 선택보다 human effort가 추가됨",
+      "id": "F22"
+    },
+    {
+      "name": "Requirements from board / side chat",
+      "description": "선택 cards와 implementation docs를 요구사항으로 변환",
+      "ui": "side chat와 requirements file",
+      "timestamps_seconds": [
+        1380,
+        1408
+      ],
+      "capture": "captures/1408000-requirements.jpg",
+      "evidence": "shown",
+      "limitation": "requirements와 actual timeline의 자동 traceability는 미확인",
+      "id": "F23"
+    },
+    {
+      "name": "Session compact",
+      "description": "heavy task 전에 context를 정리",
+      "ui": "compact command와 summary",
+      "timestamps_seconds": [
+        1428,
+        1440
+      ],
+      "capture": "captures/1408000-requirements.jpg",
+      "evidence": "shown",
+      "limitation": "50% threshold에 대한 성능 인과관계는 creator 의견",
+      "id": "F24"
+    },
+    {
+      "name": "Remote Control / phone monitoring",
+      "description": "실행 중 session을 phone에서 확인한다고 소개",
+      "ui": "toggle 설명 / duration graphic",
+      "timestamps_seconds": [
+        1485,
+        1490
+      ],
+      "capture": "captures/1485000-remote.jpg",
+      "evidence": "claimed",
+      "limitation": "phone 측 live interaction / connection은 미시연",
+      "id": "F25"
+    },
+    {
+      "name": "Low-resolution preview",
+      "description": "540×960 preview를 먼저 만들어 review",
+      "ui": "chat output link와 preview playback",
+      "timestamps_seconds": [
+        1500,
+        1505
+      ],
+      "capture": "captures/1500000-preview.jpg",
+      "evidence": "shown",
+      "limitation": "final export encode settings / latency benchmark 없음",
+      "id": "F26"
+    },
+    {
+      "name": "Component ID feedback / identity reuse",
+      "description": "누락된 component ID와 color tokens로 targeted 수정",
+      "ui": "chat feedback와 board merge",
+      "timestamps_seconds": [
+        1549,
+        1576
+      ],
+      "capture": "captures/1576000-feedback.jpg",
+      "evidence": "shown",
+      "limitation": "patch-only render / undo / partial retry는 확인되지 않음",
+      "id": "F27"
+    },
+    {
+      "name": "Reusable Skill",
+      "description": "다음 clip도 같은 style로 편집하도록 Skill 저장 제안",
+      "ui": "narration; 완전한 saved Skill 내용 없음",
+      "timestamps_seconds": [
+        1667,
+        1673
+      ],
+      "capture": "captures/1576000-feedback.jpg",
+      "evidence": "claimed",
+      "limitation": "다음 clip에 실제 재사용한 결과는 없음",
+      "id": "F28"
+    },
+    {
+      "name": "Asset project management / regeneration",
+      "description": "생성 assets를 project에서 확인하고 수정 / 재생성한다고 소개",
+      "ui": "Newtake project thumbnails",
+      "timestamps_seconds": [
+        1680,
+        1686
+      ],
+      "capture": "captures/1219000-generated-assets.jpg",
+      "evidence": "shown",
+      "limitation": "모든 regeneration action의 성공을 보여 주지는 않음",
+      "id": "F29"
+    },
+    {
+      "name": "Beginner tutorial / templates",
+      "description": "product ad, story, explainer 중 선택; 소재·storyboard·edit workflow",
+      "ui": "tutorial choices와 template canvas",
+      "timestamps_seconds": [
+        1704,
+        1716
+      ],
+      "capture": "captures/1716000-tutorial.jpg",
+      "evidence": "shown",
+      "limitation": "template 완료와 실제 final export는 미시연",
+      "id": "F30"
+    },
+    {
+      "name": "Tutorial credit incentive",
+      "description": "tutorial credit와 signup reward를 소개",
+      "ui": "end CTA narration / overlay",
+      "timestamps_seconds": [
+        1722,
+        1725
+      ],
+      "capture": "captures/1716000-tutorial.jpg",
+      "evidence": "claimed",
+      "limitation": "영상 시점 offer이며 현재 pricing / credit policy로 취급하지 않음",
+      "id": "F31"
+    }
+  ],
+  "uncertainties": [
+    "Creator output 비교를 관찰한 분석입니다. Claude / Newtake / CapCut을 직접 조작해 독립 검증한 보고서가 아닙니다.",
+    "WhisperX는 이 영상에서 소개된 tool이고, 이번 분석에 실제 사용한 ASR은 faster-whisper입니다. 둘을 동일한 alignment 검증으로 취급하지 않습니다.",
+    "가격, model naming, 무료 정책, credit incentive는 영상 시점 claim으로만 기록합니다.",
+    "Video generation assets와 podcast excerpt의 원본 권리는 별도입니다. Music license만으로 전체 video / transcript 재배포를 허용했다고 해석하지 않았습니다."
+  ]
+}
